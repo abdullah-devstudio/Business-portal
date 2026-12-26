@@ -1,2 +1,0 @@
-# Business-portal
-Business portal. 
